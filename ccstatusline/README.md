@@ -31,8 +31,8 @@ Details:
 ## Install
 
 ```bash
-git clone https://github.com/johnfu-ai/cctips.git
-cp cctips/ccstatusline/statusline.py ~/.claude/statusline.py
+git clone https://github.com/johnfu-ai/claude-code-tips.git
+cp claude-code-tips/ccstatusline/statusline.py ~/.claude/statusline.py
 ```
 
 (Or keep the clone anywhere and point the command at it — then `git pull` picks up updates.)
