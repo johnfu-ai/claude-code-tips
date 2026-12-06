@@ -1,6 +1,6 @@
 # claude-code-tips
 
-Practical [Claude Code](https://code.claude.com/) tips — small, self-contained, copy-paste ready. One folder per tip.
+Practical Claude Code tips — small, self-contained, copy-paste ready. One folder per tip.
 
 ## Tips
 
