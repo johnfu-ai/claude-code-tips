@@ -1,4 +1,4 @@
-# cctips
+# claude-code-tips
 
 Practical [Claude Code](https://code.claude.com/) tips — small, self-contained, copy-paste ready. One folder per tip.
 
